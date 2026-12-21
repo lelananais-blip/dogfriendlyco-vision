@@ -1,0 +1,370 @@
+<!DOCTYPE html><html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Your dog. Your mark. Dog Friendly Co. concept</title><link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,100,300;0,100,400;0,100,600;1,110,800&display=swap" rel="stylesheet"><style>
+:root{--b:#0a00b4;--n:#e8ff8a;--k:#111114;--s:#f4f3f1}*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Archivo,sans-serif;-webkit-font-smoothing:antialiased;color:var(--k);background:#fff}
+.i8{font-style:italic;font-weight:800;font-stretch:110%;text-transform:uppercase;letter-spacing:-.01em}
+.top{position:absolute;z-index:5;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:26px 4vw;color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.top img{height:54px}.top span{font:italic 800 15px Archivo;letter-spacing:.18em;color:var(--b)}
+.hero{position:relative;aspect-ratio:16/9;max-height:100vh;width:100%;overflow:hidden;background:#ccc}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.intro{text-align:center;padding:110px 4vw 0}.intro h1{font-size:clamp(40px,4.6vw,76px);line-height:.95;color:var(--b)}.intro p{font-weight:300;font-size:20px;color:#555;margin-top:18px}
+.hero .t{position:absolute;z-index:2;left:4vw;bottom:7%;color:#fff}
+.hero h1{font-size:clamp(52px,7vw,120px);line-height:.88}
+.hero p{font-size:18px;font-weight:300;margin-top:14px;letter-spacing:.02em}
+.sig{padding:24px 4vw 120px;text-align:center}
+.sig h2{font-size:clamp(40px,5vw,84px);line-height:.92;color:var(--b)}
+.sig p{font-weight:300;font-size:20px;color:#555;margin:20px auto 0;max-width:620px;line-height:1.5}
+.draw{width:min(640px,80vw);height:auto;margin:60px auto 0;display:block}
+.draw path{stroke-dasharray:var(--l);stroke-dashoffset:var(--l)}.draw.go path{transition:stroke-dashoffset 5.5s cubic-bezier(.45,.05,.3,1);stroke-dashoffset:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#fff}
+.steps figure{background:var(--s)}.steps .im{aspect-ratio:1;overflow:hidden;background:#fff}.steps img{width:100%;height:100%;object-fit:cover;display:block}
+.steps figcaption{padding:28px 30px 40px}.steps b{font:italic 800 14px Archivo;letter-spacing:.14em;color:var(--b);display:block;margin-bottom:10px}
+.steps span{font-size:22px;font-weight:300;line-height:1.3}
+.macro{position:relative;aspect-ratio:21/9;overflow:hidden}.macro:after,.gift:after{content:"";position:absolute;inset:0;pointer-events:none}.macro:after{background:linear-gradient(20deg,rgba(0,0,20,.7),rgba(0,0,20,0) 50%)}.gift:after{background:linear-gradient(250deg,rgba(0,0,20,.72),rgba(0,0,20,0) 55%)}.macro .t,.gift .t{z-index:2}.macro img{width:100%;height:100%;object-fit:cover;display:block}
+.macro .t{position:absolute;left:4vw;bottom:9%;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.35)}.macro h3{font-size:clamp(36px,4.2vw,70px);line-height:.92}
+.macro p{font-weight:300;font-size:18px;margin-top:10px}
+.all{padding:130px 4vw 110px}.all .hd{display:flex;justify-content:space-between;align-items:end;margin-bottom:46px}
+.all h2{font-size:clamp(40px,5vw,84px);line-height:.92;color:var(--b)}.all .hd p{font-weight:300;font-size:18px;max-width:420px;color:#555;line-height:1.5}
+.prods{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.prods .im{aspect-ratio:1;background:var(--s);overflow:hidden}.prods img{width:100%;height:100%;object-fit:cover;display:block}
+.prods h4{font-weight:600;font-size:17px;margin-top:18px}.prods p{font-weight:300;color:#666;font-size:15px;margin-top:4px}
+.acct{background:var(--s);display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;padding:130px 8vw}
+.acct h2{font-size:clamp(40px,4.6vw,78px);line-height:.92;color:var(--b)}.acct .tx p{font-weight:300;font-size:20px;line-height:1.5;color:#444;margin-top:22px;max-width:460px}
+.card{background:#fff;border-radius:18px;box-shadow:0 40px 80px rgba(0,0,40,.12);padding:34px;max-width:460px;justify-self:center;width:100%}
+.card small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#888}
+.card .mk{display:flex;gap:18px;align-items:center;margin:18px 0 22px;padding-bottom:22px;border-bottom:1px solid #eee}
+.card .mk img{width:110px;height:110px;object-fit:contain;background:#fff;border:1px solid #eee;border-radius:12px}
+.card .mk b{display:block;font:italic 800 26px Archivo;color:var(--b)}.card .mk span{font-size:13px;color:#2a8a4a;font-weight:600}
+.card .ln{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #f1f1f1;font-size:15px}
+.card .ln a{font-size:13px;font-weight:600;color:var(--b);border:1.5px solid var(--b);border-radius:20px;padding:6px 14px}
+.card .add{display:block;text-align:center;background:var(--b);color:#fff;font:italic 800 15px Archivo;text-transform:uppercase;padding:15px;border-radius:30px;margin-top:22px}
+.gift{position:relative;aspect-ratio:16/9;max-height:100vh;width:100%;overflow:hidden}.gift img{width:100%;height:100%;object-fit:cover;display:block}
+.gift .t{position:absolute;right:4vw;top:12%;max-width:440px;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.4)}.gift h3{font-size:clamp(38px,4.4vw,74px);line-height:.92}.gift p{font-weight:300;font-size:19px;margin-top:14px;line-height:1.45}
+.why{background:var(--b);color:#fff;padding:130px 4vw}.why h2{font-size:clamp(40px,5vw,84px);line-height:.92;margin-bottom:60px}.why h2 em{color:var(--n);font-style:inherit}
+.why .kk{font:italic 800 15px Archivo;letter-spacing:.16em;color:var(--n);display:block;margin-bottom:28px}
+.why .main{display:grid;grid-template-columns:1.25fr 1fr;gap:6vw;align-items:end;padding-bottom:70px;margin-bottom:60px;border-bottom:1px solid rgba(255,255,255,.25)}
+.why .main h2{margin:0}.why .main h2 em{color:var(--n);font-style:inherit}.why .main p{font-weight:300;font-size:21px;line-height:1.5;margin-top:26px;max-width:640px}
+.big78 b{display:block;font:italic 800 clamp(120px,15vw,240px)/.85 Archivo;color:var(--n)}.big78 span{display:block;font-size:20px;line-height:1.4;margin-top:16px;max-width:420px}.big78 i{display:block;font-size:13px;opacity:.6;margin-top:10px}
+.why .g{display:grid;grid-template-columns:repeat(3,1fr);gap:4vw}.why .cl{margin-top:60px;font-weight:300;font-size:20px;max-width:900px;line-height:1.5}.why .g b{display:block;font:italic 800 clamp(44px,4.6vw,76px)/1 Archivo;color:var(--n)}
+.why .g h4{font:italic 800 18px Archivo;text-transform:uppercase;margin:16px 0 8px}.why .g p{font-weight:300;font-size:16px;line-height:1.5;opacity:.9}
+.how{padding:110px 4vw;display:grid;grid-template-columns:1fr 2fr;gap:6vw}.how h2{font-size:clamp(32px,3.4vw,56px);line-height:.95;color:var(--b)}
+.how ol{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.how li{counter-increment:s;font-weight:300;font-size:15px;line-height:1.45;border-top:2px solid var(--b);padding-top:16px}
+.how li:before{content:"0" counter(s);display:block;font:italic 800 14px Archivo;color:var(--b);margin-bottom:8px}.how li b{font-weight:600;display:block;margin-bottom:4px}
+.ft{background:var(--k);color:#999;font-size:12px;padding:30px 4vw;line-height:1.6}.ft a{color:#bbb}
+@media(max-width:900px){.steps,.prods,.why .g,.how ol{grid-template-columns:1fr 1fr}.acct,.how{grid-template-columns:1fr}.all .hd{display:block}}
+</style></head><body>
+<div class="top"><img src="../img/dfc-logo-blue.png" alt="Dog Friendly Co."><span>The Mark</span></div>
+<section class="hero"><img src="img/hero.jpg" alt=""></section>
+<section class="intro"><h1 class="i8">Your dog. Your mark.</h1><p>Every dog signs its name.</p></section>
+
+<section class="sig"><p>Upload a photo. We draw your dog in one continuous line, the Dog Friendly Co. way, and the line signs their name.</p><svg class="draw" viewBox="0 0 1360.000000 1360.000000" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0.000000,1360.000000) scale(0.100000,-0.100000)"
+fill="none" stroke="#0a00b4" stroke-width="22">
+<path d="M6195 12139 c-204 -31 -344 -125 -470 -315 -40 -60 -117 -149 -240
+-274 -249 -253 -253 -267 -153 -489 75 -167 113 -195 177 -131 56 57 85 162
+106 385 26 272 98 453 241 605 150 158 412 225 586 149 96 -42 127 -45 201
+-21 96 31 127 34 192 16 43 -12 106 -17 220 -18 l160 -2 108 -42 c98 -39 115
+-42 199 -42 51 0 120 -7 156 -16 49 -12 83 -15 136 -9 143 16 195 11 272 -23
+43 -19 115 -39 188 -52 169 -30 221 -61 326 -199 19 -24 70 -85 113 -135 101
+-116 141 -189 161 -291 9 -44 19 -91 21 -103 3 -13 26 -45 51 -72 53 -56 68
+-99 54 -151 -14 -51 -89 -209 -100 -209 -17 0 -28 69 -34 217 -12 281 -40 354
+-200 521 -56 59 -124 135 -150 169 -45 61 -81 83 -107 68 -22 -14 0 -76 64
+-188 128 -222 140 -252 216 -550 83 -322 101 -418 101 -534 0 -172 -26 -240
+-175 -463 -121 -180 -147 -243 -169 -399 -18 -130 -59 -240 -77 -208 -6 10
+-40 32 -75 49 -129 62 -157 162 -114 409 49 286 48 476 -6 713 -38 172 -113
+296 -179 296 -44 0 -59 -50 -30 -100 24 -42 17 -43 -27 -5 -24 20 -86 57 -138
+83 -122 60 -130 74 -130 225 0 98 -2 108 -17 105 -16 -3 -19 -19 -23 -120 -6
+-144 -3 -140 -176 -223 -243 -117 -368 -280 -429 -560 -68 -306 -91 -376 -182
+-559 -66 -132 -72 -136 -181 -129 -115 7 -154 -12 -175 -85 l-14 -46 -28 47
+c-57 99 -69 156 -68 332 2 526 202 1134 450 1365 216 203 565 330 816 299 435
+-54 737 -403 827 -954 43 -259 15 -464 -54 -396 -20 21 -21 30 -21 219 0 311
+-58 438 -301 659 -65 58 -84 82 -84 102 -1 115 -156 261 -311 292 -210 42
+-396 -22 -499 -171 -27 -38 -51 -59 -101 -85 -374 -193 -569 -583 -679 -1360
+-19 -135 -18 -145 5 -145 17 0 17 -1 44 195 75 533 201 872 406 1093 101 109
+267 214 309 194 44 -21 63 -23 185 -16 120 7 127 9 153 35 53 52 28 149 -37
+149 -36 0 -59 -40 -53 -94 l5 -44 -91 -7 c-100 -7 -146 -1 -146 21 0 30 126
+143 196 176 112 53 304 41 417 -25 79 -47 157 -149 157 -206 0 -22 -2 -23 -45
+-18 -24 4 -60 13 -79 21 -34 14 -35 16 -25 45 22 63 -14 128 -54 98 -50 -36
+-35 -129 27 -163 46 -26 145 -49 173 -40 16 5 46 -21 149 -126 207 -212 251
+-325 238 -598 -6 -135 -5 -150 14 -193 36 -80 100 -87 139 -15 31 56 25 327
+-11 487 -22 101 -74 267 -111 354 -5 12 -3 17 8 17 9 0 29 16 45 36 l30 36 27
+-41 c40 -59 74 -46 41 17 -8 16 -23 59 -32 96 -37 149 -148 228 -265 187 -41
+-14 -44 -10 -25 28 47 89 -12 201 -105 201 -32 0 -109 -39 -109 -55 0 -24 18
+-26 52 -5 100 61 173 -31 117 -147 l-21 -43 -61 48 c-77 59 -231 137 -304 153
+l-55 13 7 35 c4 20 10 62 14 93 9 69 31 97 108 135 115 56 277 11 391 -108 59
+-61 82 -72 82 -40 0 23 -116 134 -168 160 -145 74 -297 66 -389 -21 l-31 -30
+-20 39 c-69 134 -185 74 -214 -109 l-11 -76 -24 70 c-50 148 -91 193 -235 259
+-177 81 -311 72 -502 -35 -36 -20 -66 -44 -66 -51 0 -23 24 -18 92 20 172 94
+297 102 460 30 108 -49 143 -76 172 -133 26 -52 80 -211 74 -217 -2 -2 -39
+-11 -83 -20 -140 -29 -293 -89 -407 -161 -48 -31 -53 -9 -9 42 77 87 109 189
+77 240 -39 59 -164 71 -256 24 -60 -30 -180 -121 -180 -136 0 -25 18 -23 56 6
+130 99 174 120 254 120 115 0 130 -79 39 -205 l-32 -45 -34 39 c-94 110 -268
+65 -372 -97 -16 -26 -44 -55 -60 -65 -60 -35 -31 -63 29 -29 25 13 34 14 37 4
+22 -58 96 -98 169 -89 46 5 54 -2 29 -23 -91 -75 -271 -501 -324 -765 -25
+-126 -61 -367 -62 -420 -1 -62 -15 -15 -28 91 -12 105 -4 179 38 362 43 184
+52 242 52 337 0 111 -28 215 -57 215 -22 0 -23 -14 -4 -70 36 -104 21 -294
+-43 -535 l-13 -50 -22 80 c-47 175 -68 411 -52 588 19 226 71 374 183 529 44
+62 53 79 42 88 -31 26 -161 -173 -213 -325 -85 -250 -74 -698 25 -968 9 -27
+16 -88 18 -167 3 -99 9 -144 30 -215 15 -49 31 -128 35 -175 38 -359 284 -524
+494 -330 63 59 94 127 108 238 l11 93 27 -50 c15 -27 37 -62 49 -77 11 -15 21
+-41 21 -58 0 -74 -120 -194 -182 -182 -64 13 -132 -107 -132 -234 0 -66 5 -87
+43 -174 51 -118 65 -189 57 -278 -11 -124 -67 -229 -136 -258 -39 -16 -145 -9
+-190 13 l-35 17 0 123 c0 211 -52 328 -330 752 -210 321 -265 423 -325 604
+-115 347 -124 867 -17 1080 30 61 31 65 13 75 -126 74 -174 174 -128 266 13
+28 22 34 42 32 14 -1 48 -5 75 -8 70 -8 110 17 256 160 130 128 149 158 149
+235 0 56 25 94 85 131 77 47 51 110 -45 110 -95 0 -162 -41 -311 -189 -141
+-142 -200 -221 -234 -319 -12 -37 -35 -92 -49 -122 -50 -106 -22 -215 74 -285
+l49 -36 -29 -60 c-31 -65 -42 -123 -65 -319 -25 -216 -94 -314 -319 -452 -234
+-143 -298 -281 -207 -443 52 -92 55 -86 -159 -295 -599 -585 -765 -932 -747
+-1565 3 -110 13 -251 22 -314 25 -181 -19 -336 -228 -806 -241 -543 -304 -772
+-327 -1177 -17 -325 -24 -355 -109 -499 -60 -102 -86 -187 -106 -344 -42 -332
+-89 -447 -299 -740 -121 -169 -153 -249 -127 -318 10 -24 8 -26 -42 -32 -90
+-13 -170 -43 -267 -101 -200 -122 -257 -130 -1138 -159 -662 -22 -1086 -62
+-1100 -103 -5 -15 22 -15 103 -2 200 32 563 55 1085 70 750 21 877 38 1040
+142 173 110 298 136 493 102 52 -9 101 3 137 32 21 18 30 22 30 11 0 -31 40
+-66 84 -72 43 -7 161 16 179 34 5 5 24 3 43 -5 98 -41 238 15 264 105 10 37 1
+97 -29 183 -36 103 -43 217 -26 404 19 210 32 260 102 404 l56 115 8 135 c9
+175 38 268 112 371 47 66 145 159 166 159 5 0 18 -39 30 -87 11 -49 47 -200
+80 -338 124 -515 122 -615 -20 -1035 -58 -173 -79 -210 -172 -309 -224 -236
+-297 -405 -204 -475 32 -24 70 -12 89 29 13 30 28 33 28 5 0 -29 66 -97 100
+-105 49 -11 70 3 96 62 29 65 48 65 52 0 4 -62 37 -89 77 -63 33 22 38 33 80
+177 35 118 84 244 92 236 2 -2 -4 -24 -13 -48 -42 -117 -56 -290 -30 -354 22
+-52 68 -51 84 3 6 21 22 49 34 62 l23 25 3 -24 c2 -15 -6 -33 -23 -51 -37 -39
+-28 -61 22 -54 198 28 252 99 219 287 -20 116 -7 185 24 127 8 -14 9 -67 4
+-164 -6 -122 -4 -147 10 -178 30 -62 95 -71 111 -16 22 77 52 110 42 46 -3
+-18 -7 -42 -9 -53 -6 -37 61 -32 113 7 73 55 82 82 75 225 -6 118 -5 129 30
+265 48 190 45 258 -14 404 -64 156 -67 183 -42 316 26 131 23 207 -12 363 -31
+141 -32 448 0 640 11 72 28 186 37 255 8 69 20 149 26 178 l11 54 36 -63 c173
+-293 682 -499 1177 -474 119 6 133 5 162 -14 62 -39 58 -141 -11 -314 -74
+-186 -81 -278 -36 -450 10 -39 35 -133 55 -207 46 -177 65 -300 65 -437 0
+-198 35 -275 139 -303 75 -20 93 3 67 84 -17 58 -21 116 -7 116 14 0 31 -59
+31 -109 0 -84 57 -120 168 -107 109 13 136 48 107 135 -9 28 -15 61 -13 73 l3
+23 17 -25 c10 -14 20 -52 23 -85 10 -94 13 -102 45 -115 25 -11 42 -10 95 3
+50 12 70 13 94 4 61 -23 111 35 111 128 0 82 -42 142 -179 254 -135 110 -168
+157 -211 301 -33 111 -37 224 -10 340 16 72 20 112 15 165 -7 79 -6 81 82 184
+97 113 181 301 249 555 l37 136 66 37 c207 114 347 235 436 376 26 42 52 77
+56 77 21 0 40 -117 49 -295 11 -208 37 -414 76 -600 14 -66 41 -194 60 -285
+37 -177 41 -233 29 -436 -7 -125 -6 -136 21 -235 42 -158 43 -220 3 -311 -61
+-135 -48 -307 23 -316 20 -2 30 5 48 32 37 61 44 47 34 -66 -12 -149 -8 -252
+14 -301 38 -84 137 -151 241 -164 61 -7 73 9 47 63 -17 37 -21 74 -8 74 17 0
+40 -36 52 -80 19 -73 52 -96 102 -69 50 27 63 154 27 291 -21 83 -19 105 6 72
+22 -28 35 -82 35 -144 0 -153 85 -230 240 -218 54 4 62 23 29 67 -12 17 -20
+33 -17 37 14 13 45 -9 73 -54 36 -57 83 -67 159 -33 62 27 81 59 68 114 -22
+85 24 70 50 -17 14 -46 43 -61 163 -83 180 -33 380 12 491 109 35 31 38 32 48
+14 98 -169 299 -176 479 -16 l57 52 0 -35 c0 -120 141 -115 237 8 67 88 63 85
+52 41 -23 -84 16 -145 82 -131 64 14 158 128 222 268 l26 58 31 -16 c46 -24
+47 -40 7 -121 -95 -192 -2 -269 166 -138 55 44 57 44 57 21 0 -43 36 -77 81
+-77 54 0 93 19 164 78 l60 51 6 -46 c17 -141 183 -116 285 43 23 35 42 54 61
+58 38 9 117 63 178 120 74 70 72 69 67 37 -2 -17 5 -49 18 -77 12 -27 26 -63
+30 -80 l7 -32 -66 -11 c-104 -17 -142 -31 -173 -61 -88 -88 42 -171 170 -109
+46 22 102 89 102 120 0 26 55 34 153 21 80 -10 140 -28 322 -93 115 -41 265
+-54 265 -23 0 17 -9 19 -75 21 -53 1 -99 11 -162 33 -227 80 -268 91 -364 100
+-54 5 -105 7 -113 4 -10 -4 -16 5 -21 28 -4 18 -19 56 -33 85 l-26 52 23 50
+c47 98 -11 100 -113 2 -75 -73 -180 -151 -203 -151 -9 0 -13 13 -13 41 0 90
+-115 145 -175 84 -56 -55 -14 -146 79 -169 l47 -12 -47 -53 c-71 -78 -132
+-102 -169 -64 -27 26 -15 104 24 159 17 25 31 49 31 53 0 30 -37 6 -131 -84
+-150 -144 -223 -175 -248 -103 -18 51 -14 64 40 125 171 194 396 613 375 696
+-54 219 -382 -254 -451 -651 -17 -96 -46 -138 -132 -189 -94 -55 -120 0 -58
+127 48 102 44 130 -26 169 -31 18 -39 28 -39 51 0 25 -21 60 -36 60 -41 0 -54
+-45 -27 -90 16 -28 16 -31 -20 -103 -75 -151 -171 -251 -211 -218 -21 17 -20
+32 5 127 50 187 31 264 -66 264 -77 0 -144 -54 -230 -185 -269 -409 -636 -318
+-575 142 39 302 246 611 447 669 59 17 116 7 127 -22 33 -86 -48 -262 -149
+-324 -20 -12 -34 -27 -32 -34 9 -27 40 -14 97 40 182 174 172 422 -17 388
+-281 -49 -568 -547 -515 -894 l12 -75 -41 -37 c-110 -101 -348 -145 -519 -98
+l-35 10 0 82 c0 115 -18 143 -189 313 -184 182 -263 305 -322 502 -25 83 -27
+106 -35 383 -4 162 -13 340 -19 395 -23 196 -2 389 71 650 106 383 124 637 63
+920 -51 239 -51 258 -5 475 55 257 73 687 37 885 -62 339 -210 657 -470 1009
+-141 190 -148 218 -86 337 124 238 86 447 -116 638 l-93 88 40 62 c115 182
+147 345 110 561 -6 36 -11 160 -11 275 0 121 -5 227 -11 250 -15 54 -68 105
+-109 105 -24 0 -33 5 -37 21 -9 35 -76 168 -142 282 -71 123 -75 145 -10 60
+24 -32 88 -104 141 -160 148 -154 173 -224 186 -520 7 -152 10 -176 28 -200
+47 -63 70 -44 143 113 67 145 64 213 -14 284 -37 34 -51 65 -60 129 -17 125
+-61 210 -174 339 -42 48 -102 121 -134 162 -95 127 -166 167 -342 195 -56 9
+-129 29 -169 47 -87 37 -172 46 -268 28 -58 -11 -78 -11 -117 0 -25 7 -102 16
+-171 20 -110 6 -136 11 -215 43 -120 47 -194 59 -313 51 -74 -5 -112 -2 -158
+10 -80 21 -136 20 -204 -4 -77 -27 -121 -25 -201 11 -79 34 -166 44 -264 28z
+m90 -228 c3 -6 -15 -24 -41 -41 -62 -43 -84 -82 -84 -148 0 -62 -15 -94 -64
+-141 -26 -25 -36 -30 -36 -19 0 34 -50 77 -111 95 l-60 18 51 57 c57 64 156
+142 215 169 42 20 120 25 130 10z m1379 -180 c42 -46 55 -135 33 -220 l-12
+-45 -75 3 c-41 1 -76 3 -77 4 -4 4 17 150 27 186 21 79 69 111 104 72z m-2054
+-174 c-11 -38 -24 -114 -30 -170 -23 -217 -32 -270 -54 -333 -23 -62 -58 -114
+-78 -114 -16 0 -120 230 -126 275 -10 94 -2 108 156 267 81 80 148 145 149
+145 1 -1 -7 -33 -17 -70z m370 44 c64 -46 62 -63 -15 -142 -39 -39 -82 -77
+-97 -85 l-28 -15 0 36 c0 44 -14 73 -48 102 l-26 22 30 43 c49 71 120 86 184
+39z m-196 -150 c11 -12 16 -31 14 -53 -3 -30 -6 -33 -32 -31 -44 3 -51 16 -36
+63 15 44 28 50 54 21z m1054 -71 c28 -17 56 -58 47 -68 -1 -2 -18 6 -36 17
+-69 39 -170 31 -241 -20 -39 -27 -35 -7 5 27 75 63 164 81 225 44z m-17 -80
+c27 -15 24 -56 -6 -85 -51 -52 -145 -16 -145 54 0 16 6 32 13 34 23 10 118 7
+138 -3z m-163 -104 c10 -10 31 -27 47 -37 l30 -19 -57 0 c-98 0 -153 76 -86
+118 l33 21 8 -32 c5 -18 16 -41 25 -51z m224 42 c-9 -9 -12 -7 -12 12 0 19 3
+21 12 12 9 -9 9 -15 0 -24z m1475 -19 c55 -21 94 -72 107 -139 6 -31 3 -28
+-26 24 -51 92 -106 115 -180 77 -36 -18 -38 -18 -54 0 -20 22 -19 23 21 37 40
+14 97 15 132 1z m-849 -58 c4 -39 -13 -64 -28 -41 -5 8 -10 30 -10 48 0 47 34
+41 38 -7z m273 -34 c-13 -13 -15 1 -4 30 7 17 8 17 11 -1 2 -10 -1 -23 -7 -29z
+m587 7 c30 -20 31 -92 2 -119 -23 -21 -23 -21 -74 55 l-38 55 23 18 c23 18 46
+16 87 -9z m359 6 c39 -36 52 -114 44 -275 l-3 -70 -44 170 c-24 94 -44 176
+-44 183 0 18 23 15 47 -8z m-327 -162 c-31 -25 -37 -16 -8 13 13 13 25 20 27
+15 2 -5 -6 -18 -19 -28z m-727 -163 l18 -25 -45 0 -45 0 22 24 c28 30 28 30
+50 1z m363 -82 c123 -132 171 -535 110 -906 -30 -183 -32 -239 -10 -318 22
+-77 69 -131 139 -160 85 -35 82 -84 -8 -128 -71 -34 -94 -29 -154 35 -51 56
+-53 57 -97 51 -59 -8 -62 4 -26 103 62 168 142 541 155 720 12 170 -26 343
+-115 519 -54 109 -52 146 6 84z m-204 -20 c82 -38 146 -101 187 -185 43 -86
+42 -94 -21 -102 -28 -4 -77 -21 -109 -39 -53 -29 -60 -31 -91 -19 -73 26 -92
+13 -148 -100 -19 -39 -39 -71 -45 -70 -5 0 -24 35 -42 78 -63 150 -198 238
+-292 189 -26 -13 -71 -93 -71 -125 0 -6 -16 -83 -35 -170 -38 -174 -41 -210
+-24 -350 14 -109 0 -181 -46 -235 l-25 -30 -21 25 c-11 14 -39 63 -61 109 -39
+77 -41 85 -29 115 31 74 62 182 77 263 62 341 169 525 360 622 140 71 316 80
+436 24z m-412 -308 c48 -33 83 -83 115 -164 30 -77 41 -91 71 -91 26 0 53 34
+78 100 30 79 49 97 88 82 50 -18 70 -15 133 18 31 17 59 30 63 30 9 0 -6 -262
+-19 -320 -16 -76 -48 -145 -109 -235 -104 -154 -122 -237 -80 -360 27 -78 26
+-83 -19 -146 -104 -146 -141 -262 -141 -450 0 -175 -6 -181 -93 -90 -81 83
+-103 130 -113 233 -6 65 -12 87 -41 130 -55 84 -46 118 56 222 70 72 81 88 81
+119 0 47 -21 62 -89 62 -56 0 -56 0 -59 32 -9 96 76 190 201 223 141 36 209
+76 243 141 32 62 -8 69 -46 8 -33 -53 -70 -75 -172 -100 -101 -26 -170 -61
+-204 -106 -96 -127 -82 -248 30 -241 81 5 77 -24 -18 -115 -110 -106 -124
+-164 -60 -257 32 -46 37 -62 44 -141 11 -112 31 -149 146 -267 111 -114 149
+-187 149 -287 0 -85 -25 -149 -66 -171 -28 -14 -29 -13 -130 82 -131 123 -199
+158 -309 159 -98 0 -143 -21 -246 -114 -184 -167 -381 -209 -587 -126 -272
+111 -616 545 -1007 1270 -24 44 -68 125 -99 180 -109 194 -74 275 189 440 121
+77 187 136 241 219 l39 59 0 -59 c0 -85 34 -306 65 -420 53 -196 125 -341 319
+-639 325 -502 362 -585 360 -807 l-1 -128 60 -30 c113 -57 244 -35 306 50 56
+78 74 142 75 265 0 116 -2 126 -70 285 -37 86 -39 183 -5 250 31 60 49 79 70
+73 68 -18 221 130 221 213 0 16 15 43 40 72 54 61 75 132 66 226 -4 39 -10 98
+-13 132 -6 64 52 388 83 464 28 68 88 77 164 25z m673 -42 c28 -176 18 -297
+-49 -598 -43 -197 -61 -263 -103 -378 -31 -84 -17 -111 59 -115 51 -3 57 -6
+83 -43 32 -46 85 -73 133 -67 l32 4 -28 -41 c-53 -77 -72 -129 -101 -269 -16
+-77 -49 -199 -74 -271 -24 -71 -51 -163 -60 -204 -36 -174 -94 -241 -210 -241
+-61 0 -111 17 -154 52 l-28 23 39 35 c83 77 89 238 12 366 -34 57 -35 58 -19
+96 10 27 15 74 15 157 0 177 38 300 128 419 l24 32 28 -58 c15 -32 40 -68 55
+-80 29 -23 93 -45 107 -36 18 11 6 32 -21 37 -54 11 -99 62 -120 136 -85 304
+-85 303 39 496 97 149 130 268 130 471 l0 103 33 4 c17 2 35 5 38 5 4 1 9 -15
+12 -35z m685 -572 c165 -170 171 -407 14 -638 -63 -93 -100 -175 -136 -301
+-79 -276 -174 -447 -352 -632 -105 -109 -96 -95 -263 -363 -153 -244 -171
+-283 -171 -359 0 -114 86 -196 240 -227 237 -49 268 -274 89 -651 -65 -136
+-124 -230 -221 -352 -123 -154 -138 -189 -101 -230 36 -40 102 -15 236 92 87
+68 148 93 133 54 -38 -98 -218 -282 -364 -372 -413 -253 -803 -389 -1220 -424
+-486 -41 -1034 177 -1181 470 -48 96 -48 95 11 137 232 167 451 483 394 570
+-44 67 -157 -19 -289 -221 -65 -99 -167 -291 -167 -316 0 -7 -6 -4 -12 7 -8
+12 -13 71 -14 155 -2 160 -7 177 -107 333 -127 200 -131 230 -29 209 118 -24
+143 -8 167 106 47 219 125 291 374 348 391 89 511 159 511 296 -1 93 -53 169
+-255 368 -156 154 -221 236 -250 312 -49 131 36 140 303 34 150 -60 248 -81
+327 -71 146 18 342 110 465 219 117 104 149 120 235 121 110 0 173 -36 337
+-193 148 -142 184 -164 276 -170 148 -10 217 59 262 258 11 47 40 146 65 220
+25 74 57 191 71 260 35 178 72 250 196 388 84 93 115 162 133 298 19 147 58
+247 136 354 l22 29 41 -32 c23 -17 65 -56 94 -86z m-1882 -192 c-19 -169 -127
+-289 -260 -289 -97 0 -152 85 -92 145 25 25 30 26 126 23 l100 -2 33 32 c19
+18 46 60 62 92 36 75 39 75 31 -1z m-1571 -179 c255 -458 443 -733 653 -952
+160 -166 286 -245 445 -276 l82 -16 -45 -9 c-90 -16 -175 3 -380 86 -264 108
+-381 48 -284 -145 41 -81 74 -119 254 -298 178 -176 230 -250 230 -329 0 -97
+-109 -170 -330 -221 -423 -97 -493 -146 -545 -383 -25 -114 -36 -124 -119
+-108 -154 31 -172 -28 -60 -205 31 -49 69 -109 85 -134 44 -72 61 -150 53
+-252 -5 -73 -3 -98 15 -157 21 -68 21 -74 6 -124 -8 -28 -27 -135 -40 -237
+-14 -102 -34 -255 -46 -340 -28 -205 -22 -428 15 -600 31 -140 32 -189 5 -325
+-25 -132 -21 -162 42 -327 50 -129 68 -265 39 -283 -5 -3 -10 -1 -10 5 0 16
+-47 60 -65 60 -51 0 -71 -92 -39 -181 83 -234 83 -407 -1 -459 -42 -26 -41
+-27 -37 20 10 99 -77 95 -111 -6 -16 -44 -26 -47 -45 -13 -10 18 -12 59 -7
+169 6 162 -6 212 -53 218 -60 9 -75 -54 -51 -222 18 -126 -15 -176 -129 -201
+-32 -7 -33 -6 -23 13 26 49 7 92 -39 92 -31 0 -52 -21 -79 -76 l-19 -39 -8 29
+c-14 55 3 197 36 299 36 114 36 142 0 142 -40 0 -84 -78 -131 -229 -52 -168
+-71 -218 -86 -224 -9 -2 -13 10 -13 40 0 112 -85 118 -130 8 -25 -61 -55 -16
+-47 72 6 73 50 166 111 236 71 82 53 121 -19 41 -88 -98 -141 -222 -133 -315
+4 -52 4 -53 -13 -38 -10 9 -21 32 -25 51 -13 72 -52 77 -85 11 -22 -43 -37
+-45 -56 -6 -31 63 42 195 205 371 119 128 144 173 215 393 128 394 128 501 2
+1019 -123 506 -168 709 -185 845 -18 141 -23 424 -10 600 30 414 24 774 -17
+1075 -39 281 -20 666 44 885 79 273 312 598 685 953 85 82 161 159 168 173 7
+13 14 23 15 21 1 -1 51 -90 110 -197z m3590 -540 c243 -325 405 -657 465 -948
+55 -271 44 -604 -32 -981 -35 -175 -34 -214 6 -403 70 -320 57 -540 -54 -944
+-69 -252 -75 -297 -74 -514 0 -107 6 -230 12 -273 7 -43 12 -172 12 -286 0
+-223 7 -282 47 -406 62 -193 138 -309 320 -486 146 -142 175 -187 180 -284 l3
+-60 -16 35 c-52 115 -133 108 -121 -9 6 -55 5 -60 -18 -75 l-25 -16 0 58 c0
+45 -7 73 -30 118 -31 62 -162 214 -185 214 -32 0 -20 -31 32 -81 103 -101 162
+-213 148 -286 -9 -49 -53 -47 -80 3 -24 46 -60 74 -94 74 -48 0 -67 -45 -36
+-86 22 -29 19 -31 -39 -23 -112 15 -136 45 -146 184 -8 115 -34 173 -85 197
+-56 25 -68 -22 -34 -142 25 -93 28 -190 5 -225 -24 -37 -44 -31 -57 18 -26 97
+-66 134 -114 103 -30 -20 -34 -69 -8 -105 l16 -24 -33 7 c-166 33 -235 146
+-211 351 15 132 14 166 -5 193 -22 32 -48 27 -83 -15 l-30 -37 -11 28 c-22 58
+-12 143 27 240 46 112 47 156 7 286 -26 87 -29 108 -28 240 0 175 14 237 116
+515 100 271 119 346 125 494 8 183 2 211 -130 571 -28 77 -31 94 -28 180 9
+262 8 271 -19 291 -65 49 -194 -58 -285 -234 -50 -96 -50 -97 -88 -97 -43 0
+-65 -12 -157 -86 -178 -142 -237 -127 -115 28 267 342 411 672 385 884 -18
+146 -84 207 -275 254 -102 25 -165 95 -165 183 0 66 6 77 173 346 135 217 165
+257 267 366 175 185 262 341 338 606 22 74 54 163 72 199 l33 65 22 -50 c12
+-28 57 -97 100 -155z m-4611 -1945 c-2 -49 -12 -200 -20 -335 -25 -376 -12
+-640 46 -915 38 -180 39 -168 -12 -203 -168 -115 -254 -287 -267 -533 l-7
+-137 -52 -105 c-66 -134 -89 -219 -102 -376 -5 -69 -13 -142 -15 -161 -9 -56
+12 -205 46 -325 38 -136 31 -172 -43 -205 -81 -37 -172 -23 -151 23 31 68 23
+177 -14 191 -58 23 -97 -114 -58 -206 13 -32 -139 -63 -186 -38 -26 14 -24 41
+7 105 33 70 30 119 -7 123 -39 5 -69 -42 -83 -129 -8 -47 -35 -70 -90 -76 -61
+-7 -95 3 -101 30 -9 34 20 114 61 174 28 40 34 57 26 65 -26 26 -104 -97 -123
+-195 -13 -61 -29 -66 -49 -16 -26 61 0 122 120 284 190 257 263 430 295 701
+21 175 47 278 92 351 101 167 111 205 129 492 26 428 80 651 256 1056 38 88
+98 225 133 305 34 80 82 201 105 270 23 69 45 132 48 140 9 22 21 -250 16
+-355z m1551 -422 c-21 -112 -175 -319 -324 -436 l-61 -48 29 63 c73 162 219
+374 293 429 57 41 72 39 63 -8z m2747 2 c5 -18 1 -68 -8 -130 -22 -134 -14
+-189 47 -353 143 -378 146 -520 18 -885 -33 -95 -70 -200 -82 -234 -11 -35
+-24 -63 -27 -63 -3 0 -16 48 -28 108 -11 59 -39 193 -61 298 -49 239 -68 388
+-81 629 -10 199 -14 224 -49 293 l-22 43 46 87 c56 109 124 195 172 221 49 26
+65 23 75 -14z m-927 -902 c-33 -180 -162 -481 -257 -598 -104 -127 -100 -119
+-93 -210 5 -64 2 -97 -14 -160 -35 -131 -25 -266 30 -415 40 -107 72 -145 263
+-314 99 -86 134 -182 90 -244 -28 -41 -54 -29 -54 26 0 54 -21 92 -51 92 -29
+0 -34 -25 -15 -73 20 -51 10 -62 -62 -73 -58 -9 -72 8 -72 85 0 87 -51 148
+-105 127 -20 -7 -20 -70 0 -127 20 -54 15 -65 -32 -78 -110 -31 -158 -8 -166
+79 -10 109 -69 164 -106 98 -15 -26 -11 -65 15 -156 6 -21 4 -22 -22 -16 -91
+23 -106 57 -115 274 -9 199 -22 280 -84 505 -83 301 -83 369 -3 565 49 117 52
+131 52 212 1 75 -2 90 -22 118 -29 38 -36 33 73 54 206 39 462 123 640 210 61
+30 112 55 114 55 2 1 0 -16 -4 -36z m4608 -1501 c-4 -95 -197 -443 -338 -612
+l-38 -45 8 45 c32 194 188 516 301 620 54 49 70 48 67 -8z m-8573 -336 c0 -45
+-11 -96 -20 -96 -14 0 -20 63 -10 102 13 45 30 42 30 -6z m1653 -21 c16 -43
+16 -54 4 -109 l-14 -61 -22 71 c-40 135 -13 220 32 99z m-1917 -12 c-19 -35
+-22 -7 -4 33 9 20 14 23 16 11 2 -8 -4 -28 -12 -44z m7852 -99 c33 -23 28 -64
+-20 -151 -50 -89 -136 -187 -177 -201 -145 -51 -42 271 111 347 51 25 57 26
+86 5z m1142 -84 c13 -13 20 -33 20 -60 0 -39 -1 -40 -34 -40 -64 0 -112 70
+-74 108 19 19 66 14 88 -8z m380 -215 c0 -56 -134 -129 -189 -102 -58 28 -13
+82 86 103 80 17 103 17 103 -1z M6969 10903 c-100 -103 -148 -189 -202 -359
+-42 -133 -54 -158 -108 -221 -102 -117 -107 -253 -9 -253 33 0 120 76 120 105
+0 26 -24 17 -63 -26 -102 -108 -123 25 -23 143 65 77 77 100 111 213 51 170
+128 307 224 399 38 37 44 56 18 56 -7 0 -38 -26 -68 -57z"/>
+</g></svg></section>
+
+<section class="steps">
+<figure><div class="im"><img src="../img/b-carlos.jpg" style="object-position:72% 40%" alt=""></div><figcaption><b>01 YOUR PHOTO</b><span>Any photo of your dog, from your phone.</span></figcaption></figure>
+<figure><div class="im"><img src="img/line-b.jpg" alt=""></div><figcaption><b>02 YOUR MARK</b><span>One continuous line, in our house style, that signs their name.</span></figcaption></figure>
+<figure><div class="im"><img src="img/fold.jpg" alt=""></div><figcaption><b>03 YOURS, ON EVERYTHING</b><span>Embroidered on the pieces you and your dog wear.</span></figcaption></figure></section>
+
+<section class="macro"><img src="img/macro.jpg" alt=""><div class="t"><h3 class="i8">Embroidered,<br>never printed.</h3><p>Stitched in thread, line by line, so it lasts as long as the hoodie.</p></div></section>
+
+<section class="all"><div class="hd"><h2 class="i8">One mark.<br>Everything you share.</h2><p>Your mark lives in your account. Add it to any piece, any colour, any time, in one tap.</p></div>
+<div class="prods">
+<div><div class="im"><img src="img/fold.jpg" alt=""></div><h4>Signature Hoodie, with your mark</h4><p>Suggested $99</p></div>
+<div><div class="im"><img src="img/doghoodie.jpg" alt=""></div><h4>Dog Hoodie, with your mark</h4><p>Suggested $45</p></div>
+<div><div class="im"><img src="img/harness.jpg" alt=""></div><h4>Harness name patch, with your mark</h4><p>Suggested $15 add-on</p></div>
+<div><div class="im"><img src="img/bed.jpg" alt=""></div><h4>Calming Bed, with your mark</h4><p>Suggested +$25</p></div></div></section>
+
+<section class="acct"><div class="tx"><h2 class="i8">Saved to your account.</h2><p>Draw it once, wear it forever. Every new colour, every new drop, every gift: your mark is already there, ready to add at checkout.</p></div>
+<div class="card"><small>My marks</small><div class="mk"><img src="img/line-b.jpg" alt=""><div><b>Carlos</b><span>Approved, ready to stitch</span></div></div>
+<div class="ln">Signature Hoodie, Sage<a>Add mark</a></div><div class="ln">Dog Hoodie, Sage<a>Add mark</a></div><div class="ln">Personalised Harness<a>Add mark</a></div><div class="ln">Calming Bed<a>Add mark</a></div>
+<span class="add">Add Carlos to my bag</span></div></section>
+
+<section class="gift"><img src="img/gift.jpg" alt=""><div class="t"><h3 class="i8">The gift no one else can give.</h3><p>Send a Mark gift card. They upload their dog, we draw it, they choose the piece.</p></div></section>
+
+<section class="why"><small class="kk">WHY IT WORKS FOR DOG FRIENDLY CO.</small>
+<div class="main"><div><h2 class="i8">Repeat customers.<br><em>More apparel.</em></h2>
+<p>Once their dog has a mark, every piece has a reason to be bought: the matching hoodie, the dog hoodie, the bed, the next colour, the gift for a friend. A one-time harness customer becomes an apparel customer who comes back every drop, because every new piece carries their dog.</p></div>
+<div class="big78"><b>78%</b><span>of US consumers say personalisation makes them more likely to buy again from a brand.</span><i>McKinsey, Next in Personalization, 2021</i></div></div>
+<div class="g">
+<div><b>400K+</b><h4>Built on what you do</h4><p>Personalised name harnesses already sold. The Mark extends a service your customers already love and your workshop already runs.</p></div>
+<div><b>+$20</b><h4>A premium on every piece</h4><p>Suggested premium per item. Custom pet embroidery sells around $90 at the top of the market, most of it is $25 to $45 and looks cheap.</p></div>
+<div><b>~14%</b><h4>A growing market</h4><p>Yearly growth of personalised pet apparel, faster than pet clothing overall.</p></div></div>
+<p class="cl">Every mark is drawn in the same house line, so thousands of different dogs all look unmistakably Dog Friendly Co. The customer gets something only they own. The brand gets a signature people recognise on the street.</p></section>
+
+<section class="how"><h2 class="i8">How it works, behind the scenes.</h2><ol>
+<li><b>Upload</b>The customer uploads a photo at checkout or in their account.</li>
+<li><b>Draw</b>An AI model trained on the house style draws the single line and signs the name.</li>
+<li><b>Vectorise</b>The line becomes a clean vector, then an embroidery file.</li>
+<li><b>Approve</b>A designer checks it, the customer approves a preview before anything is stitched.</li>
+<li><b>Save</b>The approved mark is stored in the account for every future order.</li></ol></section>
+
+<div class="ft">Concept by Anaïs Le Lan for a Head of Brand application. Not affiliated with Dog Friendly Co. Images are concept visuals. Market references: <a href="https://www.mckinsey.com/business-functions/growth-marketing-and-sales/our-insights/the-value-of-getting-personalization-right-or-wrong-is-multiplying">McKinsey, Next in Personalization 2021 (US survey, n=1,013)</a>, <a href="https://westandwillow.com/products/custom-pet-embroidery-crewneck">West &amp; Willow custom pet crewneck</a>, <a href="https://www.etsy.com/listing/1516361977/custom-dog-portrait-line-art-pet">Etsy custom pet listings</a>, <a href="https://www.intellectualmarketinsights.com/report/global-personalized-pet-accessories-market/imi-008576">Intellectual Market Insights, personalised pet accessories</a>; 400,000+ personalised harnesses: Dynamic Business, August 2025.</div>
+<script>
+const s=document.querySelector('.draw');s.querySelectorAll('path').forEach(p=>{const l=p.getTotalLength();p.style.setProperty('--l',l)});
+new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)s.classList.add('go')})},{threshold:.3}).observe(s);
+</script></body></html>
