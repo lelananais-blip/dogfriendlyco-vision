@@ -5,11 +5,11 @@ body{font-family:Archivo,sans-serif;-webkit-font-smoothing:antialiased;color:var
 .top{position:absolute;z-index:5;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:26px 4vw;color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
 .top img{height:54px}.top span{font:italic 800 15px Archivo;letter-spacing:.18em;color:var(--b)}
 .hero{position:relative;aspect-ratio:16/9;max-height:100vh;width:100%;overflow:hidden;background:#ccc}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,20,.55),rgba(0,0,20,.12) 40%,rgba(0,0,0,0) 58%)}
 .ht{position:absolute;z-index:2;right:4.5vw;top:10%;text-align:right}.hero .ht h1{font-size:clamp(24px,3.05vw,58px);line-height:.95;color:var(--b)}.hp{position:absolute;z-index:2;right:4.5vw;top:50%;width:13vw;text-align:right;font-size:clamp(12px,1.05vw,16px);line-height:1.5;color:#2b2b33}.sig .cap{font:italic 800 14px Archivo;letter-spacing:.16em;text-transform:uppercase;color:var(--b)}.intro{text-align:center;padding:110px 4vw 0}.intro h1{font-size:clamp(40px,4.6vw,76px);line-height:.95;color:var(--b)}.intro p{font-weight:300;font-size:20px;color:#555;margin-top:18px}
 .hero .t{position:absolute;z-index:2;left:4vw;bottom:7%;color:#fff}
-.hero h1{font-size:clamp(52px,7vw,120px);line-height:.88}
-.hero p{font-size:18px;font-weight:300;margin-top:14px;letter-spacing:.02em}
+.hero h1{font-size:clamp(40px,5vw,88px);line-height:.9}
+.hero p{font:italic 800 clamp(16px,1.5vw,26px) Archivo;margin-top:16px;letter-spacing:.06em;text-transform:uppercase;color:#e8ff8a}
 .sig{padding:110px 4vw 120px;text-align:center}
 .sig h2{font-size:clamp(40px,5vw,84px);line-height:.92;color:var(--b)}
 .sig p{font-weight:300;font-size:20px;color:#555;margin:20px auto 0;max-width:620px;line-height:1.5}
@@ -54,9 +54,9 @@ body{font-family:Archivo,sans-serif;-webkit-font-smoothing:antialiased;color:var
 @media(max-width:900px){.steps,.prods,.why .g,.how ol{grid-template-columns:1fr 1fr}.acct,.how{grid-template-columns:1fr}.all .hd{display:block}}
 </style></head><body>
 <div class="top"><img src="../img/dfc-logo-blue.png" alt="Dog Friendly Co."><span>The Mark</span></div>
-<section class="hero"><img src="img/hero.jpg" alt=""><div class="ht"><h1 class="i8">Your dog, stitched<br>in one line.</h1></div><p class="hp">Send us a photo. We draw your dog in one continuous line, sign it with their name, and embroider it on everything you both wear.</p></section>
+<section class="hero"><img src="img/hero.jpg" alt=""><div class="t"><h1 class="i8">Your dog gets<br>its own branding.</h1><p>Drawn by us. Signed by your dog.</p></div></section>
 
-<section class="sig"><p class="cap">Carlos, drawn in one line.</p><svg class="draw" viewBox="0 0 1360.000000 1360.000000" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0.000000,1360.000000) scale(0.100000,-0.100000)"
+<section class="sig"><p class="cap">Signed by Carlos.</p><svg class="draw" viewBox="0 0 1360.000000 1360.000000" xmlns="http://www.w3.org/2000/svg"><g transform="translate(0.000000,1360.000000) scale(0.100000,-0.100000)"
 fill="none" stroke="#0a00b4" stroke-width="22">
 <path d="M6195 12139 c-204 -31 -344 -125 -470 -315 -40 -60 -117 -149 -240
 -274 -249 -253 -253 -267 -153 -489 75 -167 113 -195 177 -131 56 57 85 162
